@@ -383,7 +383,7 @@ settings.removeValue(SomeClass.serializer(), "key")
 settings.removeValue(SomeClass.serializer(), "key", ignorePartial = true)
 ```
 
-To check for the existance of a serialized value, use `containsValue()` rather than `contains()`.
+To check for the existence of a serialized value, use `containsValue()` rather than `contains()`.
 
 ```kotlin
 val isPresent = settings.containsValue(SomeClass.serializer(), "key")
